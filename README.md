@@ -6,7 +6,7 @@
 
 Entry for the make.fun bounty **"Funniest Late Excuse: One Sentence, Judged"** (`u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c`). The bounty asks for one sentence, the funniest excuse for arriving late to a meeting, 1–199 characters.
 
-## The entry (121 characters)
+## The entry (116 characters)
 
 > Sorry I'm late — my smart home held me hostage and wouldn't unlock the front door until I apologized to the toaster.
 
